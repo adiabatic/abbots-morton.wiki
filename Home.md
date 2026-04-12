@@ -1,6 +1,6 @@
 # Design notes
 
-Starting with the Bold version seems like the winning play — it’ll be the hardest to get right for tight, closed loops like in `e` and `·No`.
+Starting with the Bold or Black version seems like the winning play — it’ll be the hardest to get right for tight, closed loops like in `e` and `·No`.
 
 ## Decisions
 
