@@ -1,6 +1,6 @@
 # Inspiration
 
-- Monaspace Radon (extra-large blobs of ink on the ends)
+- [Monaspace Radon](https://lettermatic.com/custom/monaspace-case-study#:~:text=FIG.%206,-—%20Each%20of%20the) (extra-large blobs of ink on the ends)
 
 ## ChatGPT’s contributions
 
