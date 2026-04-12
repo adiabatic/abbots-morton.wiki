@@ -1,3 +1,17 @@
+# Design notes
+
+Starting with the Bold version seems like the winning play — it’ll be the hardest to get right for tight, closed loops like in `e` and `·No`.
+
+## Decisions
+
+- The font’s primary inspiration will be “it looks like it was written with a pen”. No serifs.
+- Ascenders and descenders will be almost twice as tall, if not twice as tall, as the x-height.
+
+## Unanswered questions
+
+- How tall should ascenders and descenders be? How do we measure this? The top of the stroke (varies by font weight), or the middle of the stroke?
+- Should the cap height be as high as the ascender height? (Probably not.)
+
 # Inspiration
 
 - [Monaspace Radon](https://lettermatic.com/custom/monaspace-case-study#:~:text=FIG.%206,-—%20Each%20of%20the) (extra-large blobs of ink on the ends)
