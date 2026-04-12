@@ -1,0 +1,35 @@
+# Inspiration
+
+- Monaspace Radon (extra-large blobs of ink on the ends)
+
+## ChatGPT’s contributions
+
+### Readable typefaces with short x-heights
+
+- [Garamond](https://en.wikipedia.org/wiki/Garamond) — sample: [Adobe Garamond on Adobe Fonts](https://fonts.adobe.com/fonts/adobe-garamond)
+- [Bembo](https://en.wikipedia.org/wiki/Bembo)
+- [Caslon](https://en.wikipedia.org/wiki/Caslon) — sample: [Adobe Caslon on Adobe Fonts](https://fonts.adobe.com/fonts/adobe-caslon)
+- [Janson](https://en.wikipedia.org/wiki/Janson) — sample: [Janson Text on MyFonts](https://www.myfonts.com/collections/janson-text-font-linotype)
+- [Ehrhardt](https://en.wikipedia.org/wiki/Ehrhardt_(typeface)) — sample: [Ehrhardt MT on MyFonts](https://www.myfonts.com/collections/ehrhardt-mt-font-monotype-imaging)
+- [Baskerville](https://en.wikipedia.org/wiki/Baskerville) — sample: [Baskerville PT on Adobe Fonts](https://fonts.adobe.com/fonts/baskerville-pt)
+- [Centaur](https://en.wikipedia.org/wiki/Centaur_(typeface)) — sample: [Centaur on MyFonts](https://www.myfonts.com/collections/centaur-font-monotype-imaging)
+- [Palatino](https://en.wikipedia.org/wiki/Palatino) — sample: [Palatino Nova on MyFonts](https://www.myfonts.com/collections/palatino-nova-font-linotype)
+
+### Where else a typeface gets readability
+
+> * **Strong ascenders and descenders.** That gives words a more varied silhouette.
+> * **Good letter differentiation.** Letters are not just big; they are distinct.
+> * **Comfortable spacing and rhythm.** The line has a lively, easy texture instead of a flat block.
+> * **Familiar text conventions.** Many traditional book faces are tuned for sustained reading, not for maximum apparent size.
+> * **Appropriate use conditions.** They are often intended for print or larger text sizes, where a low x-height is less of a handicap.
+
+> So a low x-height is not a problem by itself. It mainly becomes a problem when combined with things like:
+
+> * text set too small,
+> * poor printing or low screen resolution,
+> * tight spacing,
+> * weak counters,
+> * too much stroke contrast.
+
+
+
