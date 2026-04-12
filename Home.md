@@ -10,6 +10,7 @@ Starting with the Bold or Black version seems like the winning play — it’ll 
 ## Unanswered questions
 
 - How tall should ascenders and descenders be? How do we measure this? The top of the stroke (varies by font weight), or the middle of the stroke?
+- Is it OK to have Short letters extend above the Short height and below the baseline, at least a little bit?
 - Should the cap height be as high as the ascender height? (Probably not.)
 
 # Inspiration
