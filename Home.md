@@ -16,6 +16,8 @@ Starting with the Bold or Black version seems like the winning play — it’ll 
 # Inspiration
 
 - [Monaspace Radon](https://lettermatic.com/custom/monaspace-case-study#:~:text=FIG.%206,-—%20Each%20of%20the) (extra-large blobs of ink on the ends)
+- SF Pro Rounded / SF Compact Rounded (look at your watch)
+- [Zed](https://www.typotheque.com/blog/zed-a-sans-for-the-needs-of-21century)
 
 ## ChatGPT’s contributions
 
