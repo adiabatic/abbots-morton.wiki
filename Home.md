@@ -18,6 +18,7 @@ Starting with the Bold or Black version seems like the winning play — it’ll 
 - [Monaspace Radon](https://lettermatic.com/custom/monaspace-case-study#:~:text=FIG.%206,-—%20Each%20of%20the) (extra-large blobs of ink on the ends)
 - SF Pro Rounded / SF Compact Rounded (look at your watch)
 - [Zed](https://www.typotheque.com/blog/zed-a-sans-for-the-needs-of-21century) (rounded)
+- [The Manual](./Quikscript%20Manual.pdf#page=13) (“Here are two ways of writing the same words. Which is written with fewer strokes of the pen?”)
 
 (I tried looking at cursive Hebrew fonts, but they all cut down the tall things and end up looking like unicase text)
 
