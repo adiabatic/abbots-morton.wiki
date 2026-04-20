@@ -19,6 +19,8 @@ Starting with the Bold or Black version seems like the winning play — it’ll 
 - SF Pro Rounded / SF Compact Rounded (look at your watch)
 - [Zed](https://www.typotheque.com/blog/zed-a-sans-for-the-needs-of-21century)
 
+(I tried looking at cursive Hebrew fonts, but they all cut down the tall things and end up looking like unicase text)
+
 ## ChatGPT’s contributions
 
 ### Readable typefaces with short x-heights
