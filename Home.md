@@ -55,48 +55,31 @@ Starting with the Bold or Black version seems like the winning play — it’ll 
 
 Rounded terminals can look very professional when the underlying skeleton is disciplined and the rounding is restrained. The references below are the ones I’d study first.
 
-
 #### Most useful core references
 
-* [[FF DIN Round](https://www.myfonts.com/collections/ff-din-round-font-fontfont)][ff-din-round] — one of the best models for “technical but softened.” It was redrawn rather than simply rounded off, which helps it keep a disciplined structure while feeling more approachable.
-* [[Avenir Next Rounded](https://www.myfonts.com/collections/avenir-next-rounded-font-linotype/)][avenir-next-rounded] — a strong reference for polished, restrained softening.
-* [[Gotham Rounded](https://www.typography.com/fonts/gotham-rounded/overview)][gotham-rounded] — good for sturdy, urban proportions with softer endings.
-* [[SF Pro Rounded](https://developer.apple.com/fonts/)][sf-pro-rounded] — excellent UI inspiration, especially for pairing with rounded interface elements.
-* [[Cera Round](https://type.today/en/cera_round)][cera-round] — a good example of geometric precision made warmer through circular stroke endings and softly rounded corners.
+* [[FF DIN Round](https://www.myfonts.com/collections/ff-din-round-font-fontfont)](https://www.myfonts.com/collections/ff-din-round-font-fontfont) — one of the best models for “technical but softened.” It was redrawn rather than simply rounded off, which helps it keep a disciplined structure while feeling more approachable.
+* [[Avenir Next Rounded](https://www.myfonts.com/collections/avenir-next-rounded-font-linotype/)](https://www.myfonts.com/collections/avenir-next-rounded-font-linotype/) — a strong reference for polished, restrained softening.
+* [[Gotham Rounded](https://www.typography.com/fonts/gotham-rounded/overview)](https://www.typography.com/fonts/gotham-rounded/overview) — good for sturdy, urban proportions with softer endings.
+* [[SF Pro Rounded](https://developer.apple.com/fonts/)](https://developer.apple.com/fonts/) — excellent UI inspiration, especially for pairing with rounded interface elements.
+* [[Cera Round](https://type.today/en/cera_round)](https://type.today/en/cera_round) — a good example of geometric precision made warmer through circular stroke endings and softly rounded corners.
 
 #### Slightly warmer brand references
 
-* [[Proxima Soft](https://www.marksimonson.com/fonts/view/proxima-soft/)][proxima-soft] — a useful modern branding reference that keeps the underlying Proxima structure while softening the finish.
-* [[Sofia Soft](https://www.myfonts.com/collections/sofia-pro-soft-font-mostardesign)][sofia-soft] — a cleaner geometric direction with careful spacing and kerning.
-* [[Trade Gothic Next Soft Rounded](https://www.myfonts.com/collections/trade-gothic-next-soft-rounded-font-linotype)][trade-gothic-next-soft-rounded] — good if you want some editorial or advertising bite, especially because it includes normal, condensed, and compressed widths.
-* [[Museo Sans Rounded](https://www.exljbris.com/museosansrounded.html)][museo-sans-rounded] — slightly more expressive, but very useful for studying display behavior.
+* [[Proxima Soft](https://www.marksimonson.com/fonts/view/proxima-soft/)](https://www.marksimonson.com/fonts/view/proxima-soft/) — a useful modern branding reference that keeps the underlying Proxima structure while softening the finish.
+* [[Sofia Soft](https://www.myfonts.com/collections/sofia-pro-soft-font-mostardesign)](https://www.myfonts.com/collections/sofia-pro-soft-font-mostardesign) — a cleaner geometric direction with careful spacing and kerning.
+* [[Trade Gothic Next Soft Rounded](https://www.myfonts.com/collections/trade-gothic-next-soft-rounded-font-linotype)](https://www.myfonts.com/collections/trade-gothic-next-soft-rounded-font-linotype) — good if you want some editorial or advertising bite, especially because it includes normal, condensed, and compressed widths.
+* [[Museo Sans Rounded](https://www.exljbris.com/museosansrounded.html)](https://www.exljbris.com/museosansrounded.html) — slightly more expressive, but very useful for studying display behavior.
 
 #### Historical/context references
 
-* [[VAG Rounded](https://www.monotype.com/fonts/library)][vag-rounded] — useful for lineage; a classic corporate rounded sans.
-* [[Caslon Rounded](https://commercialtype.com/about/collections/caslon_rounded)][caslon-rounded] — worth studying historically; often cited as the first typeface with rounded terminals.
-* [[Feature Display](https://type.today/en/feature_display)][feature-display] — a reminder that rounded terminals are not just a sans-serif move.
+* [[VAG Rounded](https://www.monotype.com/fonts/library)](https://www.monotype.com/fonts/library) — useful for lineage; a classic corporate rounded sans.
+* [[Caslon Rounded](https://commercialtype.com/about/collections/caslon_rounded)](https://commercialtype.com/about/collections/caslon_rounded) — worth studying historically; often cited as the first typeface with rounded terminals.
+* [[Feature Display](https://type.today/en/feature_display)](https://type.today/en/feature_display) — a reminder that rounded terminals are not just a sans-serif move.
 
 #### Easy open-source references
 
-* [[Nunito](https://fonts.google.com/specimen/Nunito)][nunito] and [[M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c)][m-plus-rounded-1c] — both are useful open-source references for studying rounded-terminal behavior in more accessible families.
+* [[Nunito](https://fonts.google.com/specimen/Nunito)](https://fonts.google.com/specimen/Nunito) and [[M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c)](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) — both are useful open-source references for studying rounded-terminal behavior in more accessible families.
 
 #### What to pay attention to
 
 The details worth borrowing are the terminal radius, how open the apertures stay, whether the rounding is applied everywhere or only at selected cuts, and how dots, punctuation, and numerals follow the same logic. In the strongest examples, the professionalism comes from a rational skeleton first and soft endings second.
-
-[ff-din-round]: https://www.myfonts.com/collections/ff-din-round-font-fontfont
-[avenir-next-rounded]: https://www.myfonts.com/collections/avenir-next-rounded-font-linotype/
-[gotham-rounded]: https://www.typography.com/fonts/gotham-rounded/overview
-[sf-pro-rounded]: https://developer.apple.com/fonts/
-[cera-round]: https://type.today/en/cera_round
-[proxima-soft]: https://www.marksimonson.com/fonts/view/proxima-soft/
-[sofia-soft]: https://www.myfonts.com/collections/sofia-pro-soft-font-mostardesign
-[trade-gothic-next-soft-rounded]: https://www.myfonts.com/collections/trade-gothic-next-soft-rounded-font-linotype
-[museo-sans-rounded]: https://www.exljbris.com/museosansrounded.html
-[vag-rounded]: https://www.monotype.com/fonts/library
-[caslon-rounded]: https://commercialtype.com/about/collections/caslon_rounded
-[feature-display]: https://type.today/en/feature_display
-[nunito]: https://fonts.google.com/specimen/Nunito
-[m-plus-rounded-1c]: https://fonts.google.com/specimen/M+PLUS+Rounded+1c
-
