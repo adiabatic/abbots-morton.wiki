@@ -72,7 +72,7 @@ Rounded terminals can look very professional when the underlying skeleton is dis
 
 #### Historical/context references
 
-- [VAG Rounded](https://www.monotype.com/fonts/library) — useful for lineage; a classic corporate rounded sans.
+- [VAG Rounded](https://www.monotype.com/font-library?menu%5Bfont_data.cvp.weight.label%5D=Extra%20Bold&menu%5Bfont_data.cvp.width.label%5D=Normal&query=VAG%20Rounded) — useful for lineage; a classic corporate rounded sans.
 - [Caslon Rounded](https://commercialtype.com/about/collections/caslon_rounded) — worth studying historically; often cited as the first typeface with rounded terminals.
 - [Feature Display](https://type.today/en/feature_display) — a reminder that rounded terminals are not just a sans-serif move.
 
