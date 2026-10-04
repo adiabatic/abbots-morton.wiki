@@ -1,5 +1,27 @@
 # Design notes
 
+## Goals
+
+### Critically important (otherwise, the font is a failure)
+
+- Completely handles the entirety of The Manual, with the joins that Read does (will need a handful of stylistic sets).
+
+### Normal goals
+
+- Looks _okay_, at least at first.
+
+### Stretch goals
+
+- Looks so good I replace Abbots Morton Spaceport on my site with it.
+
+### Probably-unattainable for years (if ever) goals
+
+- Looks so good I replace Seravek on my site with it.
+
+### Non-goals
+
+- Italics (I’ll hold my nose and settle for a browser-synthesized oblique).
+
 Starting with the Bold or Black version seems like the winning play — it’ll be the hardest to get right for tight, closed loops like in `e` and `·No`.
 
 ## Decisions
